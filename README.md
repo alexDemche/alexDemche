@@ -23,6 +23,8 @@ The product's code is private. A public sample is below, and I'm happy to walk t
 
 A **Model Context Protocol (MCP) server** that lets Claude Desktop, Claude Code or any MCP client query a demo salon: free slots, the calendar, customers (masked phones) and a weekly report. It has 6 read-only tools over stdio with Zod-validated parameters. Least privilege by design: no secrets, no network, no personal data. Tests cover indirect prompt injection and an end-to-end stdio run.
 
+<img src="https://raw.githubusercontent.com/alexDemche/getadminly-mcp/main/docs/demo.gif" alt="Claude Desktop querying the demo salon through the MCP server" width="720">
+
 ## Apps in the App Store
 
 | App | What it is | Stack |
